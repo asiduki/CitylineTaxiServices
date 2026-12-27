@@ -1,4 +1,4 @@
-export const SITE='https://www.example.com' // change to your domain
+export const SITE='https://www.taxiserviceinvaishali.in' // change to your domain
 export const B={name:'Cityline Taxi Services',email:'citylinetaxi82@gmail.com',phone:'083689 30727',tel:'tel:+918368930727',
 address:'VVIP Homes, C 501, Gaur City 2 Rd, Gaur City 2, Greater Noida, Ghaziabad, Uttar Pradesh 201009'}
 export const wa=(t='Hello Cityline, I want to book a cab.')=>`https://wa.me/918368930727?text=${encodeURIComponent(t)}`
